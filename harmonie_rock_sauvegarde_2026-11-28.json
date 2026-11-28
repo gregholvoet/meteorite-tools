@@ -1,0 +1,124 @@
+{
+  "app": "Explorateur des Modes - Harmonie Rock",
+  "version": 1,
+  "exportedAt": "2026-11-28T03:02:49.562Z",
+  "prefs": {
+    "root": 0,
+    "modeId": "mixolydian",
+    "notation": "FR",
+    "timbre": "overdriven_guitar",
+    "accompTimbre": "electric_piano_1",
+    "chordPlayStyle": "arp_fast",
+    "bassEnabled": true,
+    "bassTimbre": "electric_bass_pick",
+    "bassPlayStyle": "eighths",
+    "drumGroove": "rock",
+    "compareRef": "AUTO",
+    "guitarTuning": "STANDARD",
+    "fretDisplay": "NOTES",
+    "powerChords": false,
+    "tempo": 112,
+    "showAllCustomModes": false
+  },
+  "customProgressions": [
+    {
+      "id": 2,
+      "name": "Progression 2",
+      "modeId": "mixolydian",
+      "steps": [
+        {
+          "degree": 0,
+          "beats": 4
+        },
+        {
+          "degree": 3,
+          "beats": 2
+        },
+        {
+          "degree": 4,
+          "beats": 2
+        },
+        {
+          "degree": 0,
+          "beats": 4
+        },
+        {
+          "degree": 6,
+          "beats": 1
+        },
+        {
+          "degree": 5,
+          "beats": 3
+        },
+        {
+          "degree": 3,
+          "beats": 4
+        },
+        {
+          "degree": 1,
+          "beats": 2
+        },
+        {
+          "degree": 5,
+          "beats": 1
+        },
+        {
+          "degree": 4,
+          "beats": 1
+        },
+        {
+          "degree": 0,
+          "beats": 2
+        },
+        {
+          "degree": 6,
+          "beats": 1
+        },
+        {
+          "degree": 3,
+          "beats": 1
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Progression 1",
+      "modeId": "phrygian",
+      "steps": [
+        {
+          "degree": 0,
+          "beats": 4
+        },
+        {
+          "degree": 4,
+          "beats": 1
+        },
+        {
+          "degree": 3,
+          "beats": 2
+        },
+        {
+          "degree": 5,
+          "beats": 1
+        },
+        {
+          "degree": 1,
+          "beats": 4
+        },
+        {
+          "degree": 0,
+          "beats": 2
+        },
+        {
+          "degree": 1,
+          "beats": 2
+        },
+        {
+          "degree": 6,
+          "beats": 4
+        }
+      ]
+    }
+  ],
+  "skipMismatchConfirm": false
+}
