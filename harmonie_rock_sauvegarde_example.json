@@ -1,0 +1,41 @@
+{
+  "app": "Explorateur des Modes - Harmonie Rock",
+  "version": 1,
+  "exportedAt": "2026-11-28T15:27:25.394Z",
+  "prefs": {
+    "root": 0,
+    "scaleSystem": "MAJOR",
+    "modeId": "ionian",
+    "notation": "EN",
+    "timbre": "acoustic_guitar_steel",
+    "accompTimbre": "electric_piano_1",
+    "chordPlayStyle": "strum",
+    "bassTimbre": "electric_bass_pick",
+    "bassPlayStyle": "kick_lock",
+    "drumGroove": "rock",
+    "volumes": {
+      "solo": 1,
+      "accomp": 0.85,
+      "bass": 0.95,
+      "drum": 0.9
+    },
+    "muted": {
+      "accomp": false,
+      "bass": false,
+      "drum": false
+    },
+    "soloed": {
+      "accomp": false,
+      "bass": false,
+      "drum": false
+    },
+    "compareRef": "MAJOR",
+    "guitarTuning": "STANDARD",
+    "fretDisplay": "NOTES",
+    "powerChords": false,
+    "tempo": 112,
+    "showAllCustomModes": false
+  },
+  "customProgressions": [],
+  "skipMismatchConfirm": false
+}
