@@ -1041,7 +1041,7 @@ Blues / Penta
     };
     const DEGREE_KEY_LABELS = ['1', '2', '3', '4', '5', '6', '7'];
     
-    // Base de données des 3 Systèmes de Gammes Mères (21 modes au total : 7 par système)
+    // Base de données des 3 Systèmes de Gammes Mères (21 modes au total : 7 par système) + les modes blues
     const SCALE_SYSTEMS = {
         MAJOR: {
             id: 'MAJOR',
@@ -2472,6 +2472,11 @@ Blues / Penta
     // =========================================================================
     // 2. STOCKAGE LOCAL, ÉTAT GLOBAL & MOTEUR AUDIO WEB AUDIO + SOUNDFONT
     // =========================================================================
+    // Détection d'un appareil desktop / non tactile (souris précise + survol)
+    const isDesktopNonTouchDevice = typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+        ? window.matchMedia('(pointer: fine) and (hover: hover)').matches
+        : false;
+        
     const STORAGE_KEY_CUSTOM_PROGS = 'harmonie_rock_custom_progressions_v1';
     const STORAGE_KEY_USER_PREFS = 'harmonie_rock_user_prefs_v1';
 
@@ -2558,8 +2563,8 @@ Blues / Penta
         droneActive: false,
         activeLoopKey: null,
         lastLoopKey: 'preset:0',
-        degreesKeyboardEnabled: false,
-        pcKeyboardEnabled: false,
+        degreesKeyboardEnabled: isDesktopNonTouchDevice,
+        pcKeyboardEnabled: isDesktopNonTouchDevice,
         showAllCustomModes: Boolean(savedPrefs.showAllCustomModes),
         skipMismatchConfirm: Boolean(savedPrefs.skipMismatchConfirm),
         customProgressions: loadCustomProgressionsFromStorage(),
